@@ -1,9 +1,11 @@
 name: Release skill zips
+# Publish a release on GitHub (Releases -> Draft a new release); this attaches every skill zip to it.
 on:
-  push:
-    tags: ["v*"]
   release:
     types: [published]
+concurrency:
+  group: release-zips
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
@@ -22,8 +24,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ github.event.release.tag_name || github.ref_name }}
         run: |
-          if gh release view "${TAG}" >/dev/null 2>&1; then
-            gh release upload "${TAG}" dist/*.zip --clobber
-          else
-            gh release create "${TAG}" dist/*.zip --generate-notes --title "${TAG}"
-          fi
+          gh release upload "${TAG}" dist/*.zip --clobber
