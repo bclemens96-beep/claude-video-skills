@@ -1,0 +1,22 @@
+name: Improve a skill
+description: A better prompt, a new check, a measured cost, a camera move that works.
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Which skill?
+      options: [ai-movie-scene-recipe, tein-blockout-editor, camera-reference-shots, photo-memory-film, music-video-blockout, pin-cutsheet-animation]
+    validations: {required: true}
+  - type: textarea
+    id: idea
+    attributes:
+      label: The improvement
+      description: What to add or change, and how you tested it (model, date, settings).
+    validations: {required: true}
+  - type: checkboxes
+    id: pr
+    attributes:
+      label: Want to send it yourself?
+      options:
+        - label: I'll open a pull request for this

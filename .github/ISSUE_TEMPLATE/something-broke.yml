@@ -1,0 +1,21 @@
+name: Something broke
+description: A step failed, a model changed, or a price is out of date.
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Which skill?
+      options: [ai-movie-scene-recipe, tein-blockout-editor, camera-reference-shots, photo-memory-film, music-video-blockout, pin-cutsheet-animation, other]
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you asked Claude for, what it did, and what you expected. Don't paste API keys.
+    validations: {required: true}
+  - type: input
+    id: where
+    attributes:
+      label: Where did you run it?
+      placeholder: Claude.ai / Claude app / Claude Code, plus the video or image model

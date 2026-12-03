@@ -1,0 +1,21 @@
+name: Propose a new skill
+description: A video workflow you'd like to see (or build) as a Claude skill.
+labels: ["new skill"]
+body:
+  - type: input
+    id: makes
+    attributes:
+      label: What would it make?
+      placeholder: e.g. a product ad from three photos, a podcast clip with captions
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes:
+      label: The steps you use today
+      description: Rough is fine. Tools, models, and where it usually goes wrong.
+  - type: checkboxes
+    id: build
+    attributes:
+      label: Want to build it?
+      options:
+        - label: I'd like to write this skill (start from templates/your-skill-name)
