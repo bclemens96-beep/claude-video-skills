@@ -19,6 +19,7 @@
 | [photo-memory-film](skills/photo-memory-film) | A family's real photos into a 60-second film | Seedream, Seedance, ElevenLabs |
 | [music-video-blockout](skills/music-video-blockout) | Lip-synced cartoon music video from one song, no paid services | Remotion, sherpa-onnx, librosa |
 | [pin-cutsheet-animation](skills/pin-cutsheet-animation) | 2D world / 3D camera Shorts pinned to the second | any image + video model |
+| [ai-hype-reel](skills/ai-hype-reel) | 30-second photoreal AI hype reel of real people, cut on the hit | Seedream, Seedance 2.5, MAGI-2, ffmpeg |
 <!-- skills-table:end -->
 
 Browse them with previews at **[clemens.tv/skills](https://clemens.tv/skills/)**.
